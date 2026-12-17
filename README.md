@@ -1,5 +1,8 @@
 # MemoryAthena
 
+**MemoryAthena: Adaptive Routing over Latent and Generated Memories**  
+[Paper](https://arxiv.org/abs/2609.25853) · [Citation](#citation)
+
 MemoryAthena studies adaptive, multi-path Engram memory: a frozen or jointly
 trained external memory is read through three complementary pathways—E, GE,
 and GH—and an E-anchored router decides when generated memory should be
@@ -50,9 +53,9 @@ clean backbone hidden states (GH). A lightweight causal router predicts the
 relative advantage of the generated paths over E, admits a candidate only when
 it is useful and confident, and otherwise falls back exactly to E.
 
-[![MemoryAthena framework](figures/overview.png)](figures/overview.pdf)
+[![MemoryAthena framework](figures/memoryathena-overview.png)](figures/memoryathena-overview.pdf)
 
-[Open the full framework figure as a PDF](figures/overview.pdf)
+[Open the full framework figure as a PDF](figures/memoryathena-overview.pdf)
 
 ## Main results
 
@@ -171,9 +174,29 @@ No training token, private cluster path, or credential belongs in a public
 README. Raw logs, checkpoints, and job manifests remain outside the source
 checkout.
 
+## Citation
+
+If you use MemoryAthena in your research, please cite:
+
+```bibtex
+@article{li2026memoryathena,
+  title         = {MemoryAthena: Adaptive Routing over Latent and Generated Memories},
+  author        = {Li, Mingyuan and Yu, Guangsheng and Zhang, Juyuan and Wang, Xu and Man, Zhibo and Zhang, Haonan and Ji, Shaoxiong},
+  journal       = {arXiv preprint arXiv:2609.25853},
+  year          = {2026},
+  eprint        = {2609.25853},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  doi           = {10.48550/arXiv.2609.25853},
+  url           = {https://arxiv.org/abs/2609.25853}
+}
+```
+
+Related work: [XMemTransfer](https://github.com/OLAResearch/XMemTransfer) studies how to transfer a frozen memory to a different backbone.
+
 ## GitHub stars
 
-[![GitHub stars](https://img.shields.io/github/stars/MJLee00/ATHENA?style=social)](https://github.com/MJLee00/ATHENA)
+[![GitHub stars](https://img.shields.io/github/stars/OLAResearch/ATHENA?style=social)](https://github.com/OLAResearch/ATHENA)
 
 ## License
 
